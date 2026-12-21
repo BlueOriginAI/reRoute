@@ -1,0 +1,33 @@
+{
+  "name": "reroute-x-search",
+  "version": "1.2.0",
+  "description": "MCP server for native Grok X search through local reroute OAuth, callable by any model.",
+  "license": "MIT",
+  "author": "cyberElar",
+  "homepage": "https://github.com/cyberElar/reroute-x-search#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cyberElar/reroute-x-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cyberElar/reroute-x-search/issues"
+  },
+  "keywords": ["mcp", "x-search", "twitter", "grok", "reroute", "oauth", "stdio"],
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "reroute-x-search": "launcher.cjs"
+  },
+  "files": ["launcher.cjs", "x_search_mcp.py", "search_backend.py", "search_cache.py"],
+  "scripts": {
+    "start": "node launcher.cjs",
+    "test": "node --test test_launcher.cjs test_package.cjs && node test_python.cjs",
+    "prepack": "node check_package.cjs",
+    "prepublishOnly": "npm test"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

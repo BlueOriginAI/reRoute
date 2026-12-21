@@ -1,0 +1,14 @@
+{
+  "name": "reRoute",
+  "direction": "one-input-two-outputs",
+  "concept": 1,
+  "orange": "#EF6A44",
+  "ink": "#171717",
+  "master": "mark.svg",
+  "appIcon": "app-icon.svg",
+  "menuBar": [
+    "menu-bar.png",
+    "menu-bar@2x.png"
+  ],
+  "wordmarkOutlined": true
+}

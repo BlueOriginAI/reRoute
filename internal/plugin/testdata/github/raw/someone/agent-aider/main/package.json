@@ -1,0 +1,11 @@
+{
+  "name": "@magpie-community/agent-aider",
+  "version": "0.1.0",
+  "description": "Aider (aider.chat) as a reroute agent: pick one of reroute's models for it on the Agents page",
+  "type": "module",
+  "files": ["aider.agent.js", "README.md"],
+  "keywords": ["reroute", "reroute-agent", "aider", "llm-gateway"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/reroute-community/plugins.git", "directory": "packages/aider" },
+  "reroute": { "agent": "./aider.agent.js" }
+}

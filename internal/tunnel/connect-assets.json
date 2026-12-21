@@ -1,0 +1,29 @@
+{
+  "version": "0.2.7",
+  "assets": {
+    "darwin-arm64": {
+      "name": "remocode-connect-darwin-arm64",
+      "sha256": "c8d19e2b593439700f9adc5c95bc4f1370860b6a33819f290549480e72bcb754"
+    },
+    "darwin-x64": {
+      "name": "remocode-connect-darwin-x64",
+      "sha256": "9e16b7e95ff39a538927b75022de4a51cdf789a55dd0d6b0a69e5521b8bf181a"
+    },
+    "linux-arm64": {
+      "name": "remocode-connect-linux-arm64",
+      "sha256": "79ef8c53994caa5d8e1feee8a9050c2618c1057b9a8aef3a20a460d1ea8b5eb0"
+    },
+    "linux-x64": {
+      "name": "remocode-connect-linux-x64",
+      "sha256": "c202ccb2e955a1c12da9458aebffb33e813ba74eb4db002d0308b18962858bb1"
+    },
+    "win32-arm64": {
+      "name": "remocode-connect-win32-arm64.exe",
+      "sha256": "3408ebf2efd8cda4887cc597859e32277710f328e579f581261d29f0f2c8c8c8"
+    },
+    "win32-x64": {
+      "name": "remocode-connect-win32-x64.exe",
+      "sha256": "6fd3af0552bbd5fe7044b7934be7e7a56438bfb1408c454e16266166146809e3"
+    }
+  }
+}

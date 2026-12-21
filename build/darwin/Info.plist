@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key><string>reRoute</string>
+	<key>CFBundleDisplayName</key><string>reRoute</string>
+	<key>CFBundleIdentifier</key><string>com.remocode.bar.next</string>
+	<key>CFBundleExecutable</key><string>reroute</string>
+	<key>CFBundleIconFile</key><string>reroute</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleURLTypes</key>
+	<array><dict>
+		<key>CFBundleURLName</key><string>com.remocode.bar.next.import</string>
+		<key>CFBundleURLSchemes</key><array><string>reroute</string></array>
+	</dict></array>
+	<key>CFBundleShortVersionString</key><string>@VERSION@</string>
+	<key>CFBundleVersion</key><string>@VERSION@</string>
+	<key>LSMinimumSystemVersion</key><string>12.0</string>
+	<key>LSUIElement</key><true/>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSHumanReadableCopyright</key><string>reRoute · Copyright © 2026 Remocode</string>
+</dict>
+</plist>

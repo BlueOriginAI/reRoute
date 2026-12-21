@@ -1,0 +1,28 @@
+/references/
+/reroute
+/reRoute.app/
+/reRoute.app/
+/.verification/
+
+/reroute
+/reroute.exe
+/reroute.app/
+/dist/
+/reroute-dev
+/rsrc_windows_*.syso
+/reroute-dev-backend
+/reroute-dev.new
+/reroute-dev-backend.new
+/.DS_Store
+/.workbuddy/
+/.wrangler/
+/build/*.test
+
+# Finder metadata in every directory
+.DS_Store
+
+# Legacy local build outputs retained during the reRoute rename
+/reBar.app/
+/rebar
+/rebar-dev
+/rebar-dev-backend

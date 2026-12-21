@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "usereroute.reroute",
+  "name": "reroute",
+  "version": "1.0.0",
+  "author": "reroute",
+  "license": "MIT",
+  "description": "reroute's icon in the bar: a click drops down its panel, a right click opens its window.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "Widget.qml"
+  },
+  "barWidget": {
+    "displayName": "reroute",
+    "description": "Pick every agent's model from the bar: a click drops down reroute's panel, a right click opens its window.",
+    "category": "AI",
+    "aliases": ["reroute"],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

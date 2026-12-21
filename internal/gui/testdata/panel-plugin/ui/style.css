@@ -1,0 +1,7 @@
+html, body { background: transparent; }
+body { margin: 0; padding: 10px 12px; font: 13px/1.5 var(--reroute-font, system-ui); color: var(--reroute-fg); }
+p { margin: 0 0 4px; }
+.muted { color: var(--reroute-muted); }
+textarea { box-sizing: border-box; width: 100%; min-height: 56px; font: inherit; color: inherit; background: var(--reroute-card); border: 1px solid var(--reroute-line); border-radius: 6px; padding: 6px 8px; resize: vertical; }
+button { font: inherit; color: var(--reroute-accent); background: none; border: 0; padding: 0; cursor: pointer; }
+ol { margin: 0; padding-left: 18px; }
