@@ -9,7 +9,7 @@
 **不反代也能管多号**：在菜单栏一键切换 **Antigravity (Gemini)**、**Codex (ChatGPT)**、**Claude Code (Claude)** 官方账号，实时看剩余额度与重置倒计时。<br>
 **也能跨模型统一路由**：Claude Code 跑 Kimi，Codex 跑 DeepSeek，Gemini CLI 跑 GLM，所有 Agent 共用一个本地网关，额度用完悄悄切号。
 
-[![Release](https://img.shields.io/github/v/release/BlueOriginAI/reRoute?label=release&color=111111)](https://github.com/BlueOriginAI/reRoute/releases/latest) [![Stars](https://img.shields.io/github/stars/BlueOriginAI/reRoute?style=flat&color=111111)](https://github.com/BlueOriginAI/reRoute/stargazers) [![License](https://img.shields.io/badge/license-Apache%202.0-111111)](LICENSE)<br>
+[![Release](https://img.shields.io/github/v/release/BlueOriginAI/reRoute?label=release&color=111111)](https://github.com/BlueOriginAI/reRoute/releases/latest) [![Stars](https://img.shields.io/github/stars/BlueOriginAI/reRoute?style=flat&color=111111)](https://github.com/BlueOriginAI/reRoute/stargazers) [![License](https://img.shields.io/badge/license-Apache%202.0-111111)](LICENSE) [![LINUX DO](https://img.shields.io/badge/LINUX-DO-FFB003.svg)](https://linux.do)<br>
 ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D4?logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
 **[下载](https://remocode.cc/zh/)** &nbsp;·&nbsp; **[Releases](https://github.com/BlueOriginAI/reRoute/releases)** &nbsp;·&nbsp; **[文档](https://remocode.cc/docs/zh/start)** &nbsp;·&nbsp; **[完整参考（英文）](docs/reference.md)** &nbsp;·&nbsp; **[插件](https://github.com/magpie-community/plugins)** &nbsp;·&nbsp; **简体中文** · [English](README.en.md)
@@ -253,6 +253,8 @@ export function onRequest(body, ctx) {
 ## 社区
 
 有问题、有想法，或者某个模型就是不出现？欢迎在 **[GitHub Issues](https://github.com/BlueOriginAI/reRoute/issues)** 提交反馈。
+
+本项目也在 **[LINUX DO](https://linux.do)** 社区分享交流，感谢社区的支持与认可。
 
 如果 reRoute 帮你少切了一次号或少改了一次配置文件，**点个 ⭐ 能让更多人发现它。**
 
