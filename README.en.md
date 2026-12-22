@@ -31,7 +31,7 @@ Signing out and back into multiple subscriptions is tedious, and putting officia
 
 - **Switch official accounts directly — no reverse proxy required**: natively manage multiple **Gemini (Antigravity)**, **ChatGPT (Codex)**, and **Claude (Claude Code)** accounts. Credentials stay in your OS keychain and switch directly in the official client's native storage — zero proxy overhead, live remaining quotas, and exact reset countdowns.
 - **Pick any model for any agent** from one list across 60+ agents. reRoute atomically edits only the key that matters in each agent's config.
-- **Use one provider everywhere**: an API key, a local model, or the Claude, ChatGPT, Copilot, Gemini or Grok plan you're signed in to.
+- **Use one provider everywhere**: an API key, a local model, or the Claude, ChatGPT, Copilot, Gemini (Code Assist), or Grok plan you're signed in to (Antigravity official accounts are excluded and stay on proxy-free direct account switching only).
 - **Keep going when a quota runs out**: in gateway mode, a provider's next account takes over and a routing group moves on to another model or provider, so the agent never sees the error. With one account and no group, errors pass through as-is.
 - **Keep your secrets off vendor servers**: once you turn masking on in **Settings → Privacy** (off by default), keys, passwords, and emails in a prompt are masked locally before the request leaves your computer and restored in the reply.
 

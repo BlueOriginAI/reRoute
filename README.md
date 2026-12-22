@@ -31,7 +31,7 @@
 
 - **不反代直连管理多账号**：原生支持 **Gemini (Antigravity)**、**ChatGPT (Codex)** 与 **Claude (Claude Code)**。不改 Base URL、不走反向代理，直接通过系统钥匙串与原生凭据安全切换官方客户端账号，并实时展示剩余额度与重置时间。
 - **任意 Agent 用任意模型**：在一张表里为 60+ 款 Agent 选择任意模型，reRoute 只原子改写配置里该改的那一个键。
-- **一个 provider 处处能用**：API key、本地模型，或者你登录着的 Claude、ChatGPT、Copilot、Gemini、Grok 订阅，都能统一提供给其他 Agent 使用。
+- **一个 provider 处处能用**：API key、本地模型，或者你登录着的 Claude、ChatGPT、Copilot、Gemini（Code Assist）、Grok 订阅，都能统一提供给其他 Agent 使用（Antigravity 官方账号除外，只做不反代直连切号）。
 - **额度用完也不断**：网关模式下同一个服务商的下一个账号自动接上，路由组还能换到别的模型或服务商，Agent 看不到报错。只有一个账号又没建路由组时，报错原样回给 Agent。
 - **密钥不出你的电脑**：在 **设置 → 隐私** 打开脱敏后（默认关闭），提示词里的密钥、密码、邮箱，在请求离开电脑前就在本地脱敏，回复里再换回原值。
 
