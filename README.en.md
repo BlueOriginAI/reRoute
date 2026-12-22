@@ -156,11 +156,11 @@ Pick a preset, paste a key. Model lists come from the vendor, with names and rea
 
 ### Subscriptions
 
-In addition to direct proxy-free account switching, gateway mode lets you expose your signed-in subscriptions as providers for every other agent, with automatic multi-account failover:
+In gateway mode, the following signed-in subscriptions can be exposed as providers for other agents with automatic multi-account failover. **Antigravity (Gemini)** official accounts stay on proxy-free direct account switching and do not go through the local gateway, while **Codex (ChatGPT)** subscriptions can continue to be served through the local gateway for other agents:
 
 - **Claude**: drives the real local `claude` binary and bridges your agent's tools over MCP
-- **Codex / ChatGPT**: your ChatGPT plan's models, in every other agent
-- **GitHub Copilot**, **Gemini (Code Assist)**, **Antigravity**, **Grok (SuperGrok)** and more
+- **Codex / ChatGPT**: your ChatGPT plan's models, served to every other agent through the local gateway
+- **GitHub Copilot**, **Gemini (Code Assist)**, **Grok (SuperGrok)** and more
 - **Any OpenCode auth plugin or pi package** from npm
 
 **Daily warm-up** starts each Claude and ChatGPT account's 5-hour window at the times you choose, or the moment the last one resets.

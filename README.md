@@ -156,11 +156,11 @@ Agent 会把读到的东西放进提示词：一个 `.env`、一份配置、一�
 
 ### 订阅
 
-除了不反代直连切号外，你也可以在网关模式下把已登录的订阅当成 provider 提供给其他所有 Agent 使用；每个订阅支持添加多个账号并自动轮换故障转移：
+网关模式下可以把以下已登录的订阅当成 provider 提供给其他 Agent 使用，并支持多账号自动轮换与故障转移；**Antigravity（Gemini）** 官方账号只做不反代直连切号，不走本地网关，而 **Codex（ChatGPT）** 订阅可以继续接入本地网关供其他 Agent 使用：
 
 - **Claude**：驱动本机真正的 `claude` 程序，通过 MCP 桥接你的 Agent 的工具
-- **Codex / ChatGPT**：你的 ChatGPT 订阅里的模型，给所有其他 Agent 用
-- **GitHub Copilot**、**Gemini（Code Assist）**、**Antigravity**、**Grok（SuperGrok）** 等等
+- **Codex / ChatGPT**：你的 ChatGPT 订阅里的模型，通过本地网关给所有其他 Agent 用
+- **GitHub Copilot**、**Gemini（Code Assist）**、**Grok（SuperGrok）** 等等
 - **任何 OpenCode 登录插件或 pi 包**，直接从 npm 安装
 
 **每日预热**会在你选定的时间，或者上一个窗口刚重置时，启动每个 Claude 和 ChatGPT 账号的 5 小时窗口。

@@ -968,7 +968,7 @@ each request; reRoute serves them to agents like any provider's.
 ```sh
 reRoute plugin add workbuddy              # a community plugin by its name (WorkBuddy, think-tags, Qoder)
 reRoute plugin add opencode-gemini-auth   # an npm package, or a path to a plugin of your own
-reRoute plugin add pi-antigravity         # a pi package, the same way
+reRoute plugin add <pi-package>           # a pi package, the same way
 reRoute plugin                           # the plugins, what each signs in to, and whether you are
 reRoute plugin login google-plugin       # its sign-in: the method, its questions, the browser or a key
 reRoute plugin logout google-plugin
@@ -1691,15 +1691,16 @@ to the Responses API the grok CLI uses, a Devin subscription to the API the
 devin CLI uses, and a Cursor subscription to the agent API cursor-agent
 uses, each with the CLI's sign-in and the caller's tools passed through
 (Cursor's model calls them as MCP tools; none of Cursor's own tools run).
-Google sign-ins — Gemini CLI's and Antigravity's — talk to Google's Code
-Assist API directly: reRoute reads Gemini CLI's own login from `~/.gemini` or
-signs one in itself, and refreshes the token in memory. Google no longer
-serves Gemini CLI's sign-in to individual accounts, only to Gemini Code
-Assist Standard and Enterprise, which need a Google Cloud project named
-(`reroute accounts project gemini <email> <project-id>`, or
-`GOOGLE_CLOUD_PROJECT` in `~/.gemini/.env`). Google may suspend an
-Antigravity account it sees used outside Antigravity, so reRoute asks before
-adding one; use an account you can afford to lose.
+A Gemini CLI sign-in talks to Google's Code Assist API directly: reRoute reads
+Gemini CLI's own login from `~/.gemini` or signs one in itself, and refreshes
+the token in memory. Google no longer serves Gemini CLI's sign-in to individual
+accounts, only to Gemini Code Assist Standard and Enterprise, which need a
+Google Cloud project named (`reroute accounts project gemini <email>
+<project-id>`, or `GOOGLE_CLOUD_PROJECT` in `~/.gemini/.env`). Antigravity
+official accounts use proxy-free direct account switching in the menu bar and
+do not go through the local gateway (Codex / ChatGPT subscriptions continue to
+be served through the local gateway for other agents); Google may suspend an
+Antigravity account it sees used outside Antigravity.
 
 Accounts signed in elsewhere can be imported from their files instead of
 signed in again: *Import accounts from a file…* under a subscription's
